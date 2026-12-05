@@ -1,0 +1,882 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A detailed scientific research project exploring Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.">
+  <title>AI Technology | Mohamed & Team</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-box">
+      <div class="welcome-logo">AI</div>
+      <span class="welcome-tag">WELCOME TO THE FUTURE</span>
+      <h1 data-ar="أهلاً بك في عالم الذكاء الاصطناعي"
+          data-en="Welcome to the World of AI">
+        أهلاً بك في عالم الذكاء الاصطناعي
+      </h1>
+      <p data-ar="رحلة علمية لاكتشاف التكنولوجيا التي تعيد تشكيل المستقبل."
+         data-en="A scientific journey exploring the technology shaping our future.">
+        رحلة علمية لاكتشاف التكنولوجيا التي تعيد تشكيل المستقبل.
+      </p>
+      <button id="enterBtn" class="enter-btn">
+        <span data-ar="ابدأ الرحلة" data-en="Start Exploring">ابدأ الرحلة</span>
+        <span>→</span>
+      </button>
+      <div class="welcome-footer">
+        POWERED BY CURIOSITY • CREATED BY OUR TEAM
+      </div>
+    </div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- HEADER -->
+  <header class="main-header">
+    <div class="container nav-container">
+
+      <a href="#home" class="brand">
+        <span class="brand-icon">AI</span>
+        <span>AI <b>TECHNOLOGY</b></span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+      <nav class="navigation" id="navigation">
+        <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#contents" data-ar="الفهرس" data-en="Contents">الفهرس</a>
+        <a href="#ai">AI</a>
+        <a href="#ml">ML</a>
+        <a href="#dl">DL</a>
+        <a href="#genai">GenAI</a>
+        <a href="#sources" data-ar="المصادر" data-en="Sources">المصادر</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="small-btn" id="languageBtn">EN</button>
+        <button class="small-btn" id="themeBtn" aria-label="Toggle theme">☀</button>
+        <button class="small-btn pdf-btn" id="pdfBtn"
+          data-ar="PDF" data-en="PDF">PDF</button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- COVER -->
+    <section class="cover-page section" id="home">
+      <div class="cover-grid container">
+
+        <div class="cover-content">
+          <span class="eyebrow"
+            data-ar="بحث علمي وتقني متكامل"
+            data-en="COMPLETE SCIENTIFIC RESEARCH">
+            بحث علمي وتقني متكامل
+          </span>
+
+          <h1>
+            THE FUTURE<br>
+            <span>OF INTELLIGENCE</span>
+          </h1>
+
+          <h2 data-ar="الذكاء الاصطناعي وتطور تقنيات التعلم الحديثة"
+              data-en="Artificial Intelligence and the Evolution of Modern Learning Technologies">
+            الذكاء الاصطناعي وتطور تقنيات التعلم الحديثة
+          </h2>
+
+          <p class="cover-description"
+             data-ar="استكشف العلاقة بين الذكاء الاصطناعي والتعلم الآلي والتعلم العميق والذكاء الاصطناعي التوليدي، وكيف تعمل هذه التقنيات على تغيير العالم."
+             data-en="Explore the relationship between Artificial Intelligence, Machine Learning, Deep Learning and Generative AI, and how these technologies are transforming the world.">
+            استكشف العلاقة بين الذكاء الاصطناعي والتعلم الآلي والتعلم العميق والذكاء الاصطناعي التوليدي، وكيف تعمل هذه التقنيات على تغيير العالم.
+          </p>
+
+          <div class="cover-buttons">
+            <a href="#introduction" class="primary-btn"
+               data-ar="ابدأ القراءة ←"
+               data-en="Start Reading →">ابدأ القراءة ←</a>
+            <a href="#contents" class="secondary-btn"
+               data-ar="استكشف الفهرس"
+               data-en="Explore Contents">استكشف الفهرس</a>
+          </div>
+
+          <div class="cover-meta">
+            <span>01 — AI</span>
+            <span>02 — ML</span>
+            <span>03 — DL</span>
+            <span>04 — GenAI</span>
+          </div>
+        </div>
+
+        <div class="cover-visual">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="core">
+            <span>AI</span>
+            <small>INTELLIGENCE</small>
+          </div>
+          <div class="orbit-label label-one">MACHINE LEARNING</div>
+          <div class="orbit-label label-two">DEEP LEARNING</div>
+          <div class="orbit-label label-three">GENERATIVE AI</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECT INFORMATION -->
+    <section class="project-info container">
+      <div class="info-card">
+        <span class="info-icon">⌘</span>
+        <div>
+          <small data-ar="نوع المشروع" data-en="PROJECT TYPE">نوع المشروع</small>
+          <strong data-ar="بحث علمي" data-en="Scientific Research">بحث علمي</strong>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="info-icon">◈</span>
+        <div>
+          <small data-ar="المجال" data-en="FIELD">المجال</small>
+          <strong data-ar="التكنولوجيا والذكاء الاصطناعي" data-en="Technology & AI">التكنولوجيا والذكاء الاصطناعي</strong>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="info-icon">◎</span>
+        <div>
+          <small data-ar="فريق العمل" data-en="TEAM">فريق العمل</small>
+          <strong>5 MEMBERS</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENTS -->
+    <section class="section container" id="contents">
+      <div class="section-heading">
+        <span class="eyebrow">RESEARCH STRUCTURE</span>
+        <h2 data-ar="فهرس البحث" data-en="Table of Contents">فهرس البحث</h2>
+        <p data-ar="خريطة منظمة لأهم موضوعات الدراسة."
+           data-en="An organized guide to the main research topics.">
+          خريطة منظمة لأهم موضوعات الدراسة.
+        </p>
+      </div>
+
+      <div class="contents-grid">
+        <a href="#summary" class="contents-card"><span>01</span><strong data-ar="الملخص" data-en="Abstract">الملخص</strong><small>ABSTRACT</small></a>
+        <a href="#introduction" class="contents-card"><span>02</span><strong data-ar="المقدمة" data-en="Introduction">المقدمة</strong><small>INTRODUCTION</small></a>
+        <a href="#objectives" class="contents-card"><span>03</span><strong data-ar="الأهداف والمنهجية" data-en="Objectives & Methodology">الأهداف والمنهجية</strong><small>RESEARCH PLAN</small></a>
+        <a href="#ai" class="contents-card"><span>04</span><strong>Artificial Intelligence</strong><small>AI</small></a>
+        <a href="#ml" class="contents-card"><span>05</span><strong>Machine Learning</strong><small>ML</small></a>
+        <a href="#dl" class="contents-card"><span>06</span><strong>Deep Learning</strong><small>DL</small></a>
+        <a href="#genai" class="contents-card"><span>07</span><strong>Generative AI</strong><small>GenAI</small></a>
+        <a href="#comparison" class="contents-card"><span>08</span><strong data-ar="المقارنة والعلاقة" data-en="Comparison & Relationship">المقارنة والعلاقة</strong><small>COMPARISON</small></a>
+        <a href="#applications" class="contents-card"><span>09</span><strong data-ar="التطبيقات العملية" data-en="Applications">التطبيقات العملية</strong><small>APPLICATIONS</small></a>
+        <a href="#challenges" class="contents-card"><span>10</span><strong data-ar="التحديات والأخلاقيات" data-en="Challenges & Ethics">التحديات والأخلاقيات</strong><small>CHALLENGES</small></a>
+        <a href="#future" class="contents-card"><span>11</span><strong data-ar="المستقبل" data-en="The Future">المستقبل</strong><small>FUTURE</small></a>
+        <a href="#conclusion" class="contents-card"><span>12</span><strong data-ar="الخاتمة" data-en="Conclusion">الخاتمة</strong><small>CONCLUSION</small></a>
+        <a href="#sources" class="contents-card"><span>13</span><strong data-ar="المصادر والمراجع" data-en="References">المصادر والمراجع</strong><small>REFERENCES</small></a>
+      </div>
+    </section>
+
+    <!-- ABSTRACT -->
+    <section class="section container article-section" id="summary">
+      <div class="section-heading">
+        <span class="eyebrow">01 / ABSTRACT</span>
+        <h2 data-ar="ملخص البحث" data-en="Research Abstract">ملخص البحث</h2>
+      </div>
+
+      <div class="article-card">
+        <p>
+          يتناول هذا البحث واحدًا من أهم المجالات التقنية في العصر الحديث، وهو الذكاء الاصطناعي، مع التركيز على أربعة مفاهيم مترابطة: الذكاء الاصطناعي (AI)، والتعلم الآلي (ML)، والتعلم العميق (DL)، والذكاء الاصطناعي التوليدي (GenAI).
+        </p>
+        <p>
+          يوضح البحث المفاهيم الأساسية لكل مجال، وتطوره التاريخي، وآليات عمله، وأبرز أنواعه وتطبيقاته. كما يشرح العلاقة بين هذه التقنيات، والفروق بينها، ودورها في قطاعات مثل التعليم والطب والصناعة والأعمال والإبداع الرقمي.
+        </p>
+        <p>
+          ويناقش البحث كذلك التحديات المرتبطة بالخصوصية والتحيز والأمن والموثوقية، وأهمية الاستخدام المسؤول لهذه التقنيات. ويهدف إلى تقديم فهم علمي منظم يساعد القارئ على إدراك كيف تتكامل هذه المجالات في تشكيل مستقبل التكنولوجيا.
+        </p>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section container article-section" id="introduction">
+      <div class="section-heading">
+        <span class="eyebrow">02 / INTRODUCTION</span>
+        <h2 data-ar="المقدمة" data-en="Introduction">المقدمة</h2>
+      </div>
+
+      <div class="article-card">
+        <p>
+          شهد العالم خلال العقود الأخيرة تطورًا متسارعًا في علوم الحاسب والاتصالات ومعالجة البيانات. وأصبحت الأنظمة الرقمية قادرة على تنفيذ مهام كانت تتطلب سابقًا قدرًا كبيرًا من التحليل البشري، مثل التعرف على الصور، وفهم اللغة، والتنبؤ بالنتائج، وتقديم التوصيات.
+        </p>
+        <p>
+          يمثل الذكاء الاصطناعي الإطار العام الذي يدرس كيفية بناء أنظمة قادرة على أداء مهام تتطلب عادةً ذكاءً بشريًا. ومن داخل هذا المجال تطور التعلم الآلي، الذي يعتمد على البيانات لاكتشاف الأنماط وتحسين الأداء. ثم ظهر التعلم العميق بوصفه مجموعة من أساليب التعلم الآلي القائمة على الشبكات العصبية متعددة الطبقات.
+        </p>
+        <p>
+          وفي السنوات الأخيرة انتشرت تطبيقات الذكاء الاصطناعي التوليدي، التي تستطيع إنشاء محتوى جديد مثل النصوص والصور والأصوات والبرمجيات. وقد أدى هذا التطور إلى زيادة أهمية فهم العلاقة بين هذه المجالات، بدلًا من التعامل معها باعتبارها مصطلحات منفصلة.
+        </p>
+        <h3>مشكلة البحث</h3>
+        <p>
+          تكمن مشكلة البحث في وجود تداخل بين المصطلحات AI وML وDL وGenAI، مما قد يؤدي إلى الخلط بينها. لذلك يسعى البحث إلى توضيح تعريف كل مجال، وبيان حدوده، وطريقة ارتباطه بالمجالات الأخرى.
+        </p>
+        <h3>أسئلة البحث</h3>
+        <ul>
+          <li>ما المقصود بالذكاء الاصطناعي؟</li>
+          <li>كيف يختلف التعلم الآلي عن البرمجة التقليدية؟</li>
+          <li>ما الذي يميز التعلم العميق عن أساليب التعلم الآلي الأخرى؟</li>
+          <li>كيف يعمل الذكاء الاصطناعي التوليدي؟</li>
+          <li>ما أبرز تطبيقات هذه التقنيات وتحدياتها؟</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- OBJECTIVES -->
+    <section class="section container article-section" id="objectives">
+      <div class="section-heading">
+        <span class="eyebrow">03 / RESEARCH OBJECTIVES</span>
+        <h2 data-ar="أهداف البحث والمنهجية" data-en="Objectives & Methodology">أهداف البحث والمنهجية</h2>
+      </div>
+
+      <div class="article-card">
+        <h3>أولًا: أهداف البحث</h3>
+        <ul>
+          <li>تقديم تعريف علمي واضح للذكاء الاصطناعي ومجالاته الفرعية.</li>
+          <li>شرح كيفية تعلم الأنظمة من البيانات.</li>
+          <li>التعرف على بنية الشبكات العصبية والتعلم العميق.</li>
+          <li>فهم النماذج التوليدية واستخداماتها.</li>
+          <li>المقارنة بين التقنيات الأربع من حيث الهدف وطريقة العمل.</li>
+          <li>تحليل الفوائد والمخاطر والتحديات الأخلاقية.</li>
+        </ul>
+
+        <h3>ثانيًا: منهجية البحث</h3>
+        <p>
+          يعتمد البحث على المنهج الوصفي التحليلي؛ إذ يعرض المفاهيم العلمية، ثم يحلل أوجه التشابه والاختلاف بينها، ويستعين بأمثلة تطبيقية ومراجع تعليمية وأبحاث علمية منشورة.
+        </p>
+        <p>
+          لا يقدم هذا البحث تجربة مخبرية أصلية أو نتائج تجريبية جديدة، بل يجمع المعرفة المنشورة وينظمها في صورة دراسة تعليمية مقارنة.
+        </p>
+      </div>
+    </section>
+
+    <!-- AI -->
+    <section class="section container article-section" id="ai">
+      <div class="section-heading">
+        <span class="eyebrow">04 / ARTIFICIAL INTELLIGENCE</span>
+        <h2>Artificial Intelligence <span class="accent">(AI)</span></h2>
+        <p data-ar="الذكاء الاصطناعي: المجال الأوسع الذي يجمع تقنيات بناء الأنظمة الذكية."
+           data-en="Artificial Intelligence: the broader field of building intelligent systems.">
+          الذكاء الاصطناعي: المجال الأوسع الذي يجمع تقنيات بناء الأنظمة الذكية.
+        </p>
+      </div>
+
+      <div class="article-card">
+        <h3>1. تعريف الذكاء الاصطناعي</h3>
+        <p>
+          الذكاء الاصطناعي هو مجال من علوم الحاسب يهتم بتصميم وتطوير أنظمة تستطيع تنفيذ مهام ترتبط عادةً بقدرات بشرية، مثل الاستدلال والتعلم والتخطيط وفهم اللغة والتعرف على الأنماط واتخاذ القرارات.
+        </p>
+        <p>
+          لا يعني ذلك أن كل نظام ذكاء اصطناعي يمتلك وعيًا أو مشاعر أو فهمًا بشريًا. فالكثير من الأنظمة تؤدي مهام محددة باستخدام قواعد أو خوارزميات أو نماذج رياضية مدربة على البيانات.
+        </p>
+
+        <h3>2. التطور التاريخي</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>1950</span>
+            <div><strong>اختبار تورينج</strong><p>طرح آلان تورينج فكرة اختبار قدرة الآلة على إظهار سلوك حواري يشبه الإنسان.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span>1956</span>
+            <div><strong>بداية المجال رسميًا</strong><p>ارتبط مصطلح Artificial Intelligence بمؤتمر دارتموث الذي ساعد في تأسيس المجال البحثي.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span>1980s</span>
+            <div><strong>الأنظمة الخبيرة</strong><p>انتشرت أنظمة تعتمد على قواعد ومعرفة متخصصة لمحاكاة بعض قرارات الخبراء.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span>2012</span>
+            <div><strong>تقدم التعلم العميق</strong><p>حقق التعلم العميق نجاحًا بارزًا في التعرف على الصور ضمن مسابقة ImageNet.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span>2017</span>
+            <div><strong>بنية Transformer</strong><p>نشر بحث Attention Is All You Need، وأصبح أساسًا لكثير من النماذج الحديثة.</p></div>
+          </div>
+          <div class="timeline-item">
+            <span>2020s</span>
+            <div><strong>انتشار الذكاء التوليدي</strong><p>انتشرت تطبيقات توليد النصوص والصور والصوت والبرمجيات على نطاق واسع.</p></div>
+          </div>
+        </div>
+
+        <h3>3. المكونات الأساسية</h3>
+        <ul>
+          <li><strong>البيانات:</strong> المعلومات المستخدمة في تدريب الأنظمة أو تشغيلها.</li>
+          <li><strong>الخوارزميات:</strong> خطوات رياضية ومنطقية لمعالجة البيانات.</li>
+          <li><strong>النماذج:</strong> تمثيلات تتعلم الأنماط أو تنفذ مهام محددة.</li>
+          <li><strong>الحوسبة:</strong> المعالجات والذاكرة والموارد اللازمة للتشغيل.</li>
+          <li><strong>التقييم:</strong> قياس الأداء والدقة والموثوقية.</li>
+        </ul>
+
+        <h3>4. أنواع الذكاء الاصطناعي حسب نطاق القدرة</h3>
+        <div class="sub-grid">
+          <div class="sub-card">
+            <h4>الذكاء الاصطناعي الضيق</h4>
+            <p>أنظمة مصممة لمهمة أو مجموعة مهام محددة، مثل الترجمة والتعرف على الوجوه وأنظمة التوصية.</p>
+          </div>
+          <div class="sub-card">
+            <h4>الذكاء الاصطناعي العام</h4>
+            <p>مفهوم افتراضي لنظام يمتلك مرونة معرفية واسعة عبر مجالات متعددة بمستوى يقارب الإنسان. لا يوجد اتفاق علمي على وجود نظام يحقق هذا المفهوم حتى الآن.</p>
+          </div>
+          <div class="sub-card">
+            <h4>الذكاء الفائق</h4>
+            <p>تصور نظري لنظام تتجاوز قدراته المعرفية قدرات الإنسان في معظم المجالات، ويظل موضوعًا للنقاش والدراسة المستقبلية.</p>
+          </div>
+        </div>
+
+        <h3>5. أبرز التطبيقات</h3>
+        <ul>
+          <li>المساعدات الرقمية وأنظمة المحادثة.</li>
+          <li>التعرف على الصور والأصوات.</li>
+          <li>الترجمة الآلية وتحليل النصوص.</li>
+          <li>التوصيات في منصات المحتوى والتجارة.</li>
+          <li>مساعدة الأطباء في تحليل بعض البيانات الطبية.</li>
+          <li>الروبوتات والأنظمة ذاتية التحكم.</li>
+        </ul>
+
+        <h3>6. الفوائد والقيود</h3>
+        <p>
+          تشمل الفوائد زيادة الكفاءة، وتسريع تحليل المعلومات، وأتمتة المهام المتكررة، ومساعدة الإنسان على اتخاذ قرارات أكثر استنارة. لكن النتائج تعتمد على جودة البيانات والتصميم والاختبار، وقد تظهر أخطاء أو تحيزات أو مشكلات في الخصوصية.
+        </p>
+      </div>
+    </section>
+
+    <!-- ML -->
+    <section class="section container article-section" id="ml">
+      <div class="section-heading">
+        <span class="eyebrow">05 / MACHINE LEARNING</span>
+        <h2>Machine Learning <span class="accent">(ML)</span></h2>
+        <p>التعلم الآلي: جعل الأنظمة تتعلم الأنماط من البيانات.</p>
+      </div>
+
+      <div class="article-card">
+        <h3>1. تعريف التعلم الآلي</h3>
+        <p>
+          التعلم الآلي هو أحد فروع الذكاء الاصطناعي، ويهتم بتطوير خوارزميات تسمح للحاسوب بالتعلم من البيانات وتحسين أدائه في مهمة معينة دون الحاجة إلى كتابة تعليمات منفصلة لكل حالة ممكنة.
+        </p>
+        <p>
+          يتعلم النموذج العلاقات والأنماط من أمثلة سابقة، ثم يستخدم ما تعلمه لإجراء تنبؤات أو تصنيفات على بيانات جديدة.
+        </p>
+
+        <h3>2. الفرق عن البرمجة التقليدية</h3>
+        <div class="comparison-mini">
+          <div><strong>البرمجة التقليدية</strong><p>بيانات + قواعد يكتبها المبرمج ← نتائج.</p></div>
+          <div><strong>التعلم الآلي</strong><p>بيانات + أمثلة معروفة ← نموذج يتعلم القواعد والأنماط.</p></div>
+        </div>
+
+        <h3>3. مراحل بناء نموذج تعلم آلي</h3>
+        <ol>
+          <li><strong>جمع البيانات:</strong> تحديد مصادر مناسبة للمشكلة.</li>
+          <li><strong>تنظيف البيانات:</strong> معالجة القيم المفقودة والتكرار والأخطاء.</li>
+          <li><strong>اختيار الخصائص:</strong> تحديد المعلومات المفيدة للتعلم.</li>
+          <li><strong>تقسيم البيانات:</strong> إعداد مجموعات التدريب والتحقق والاختبار.</li>
+          <li><strong>اختيار الخوارزمية:</strong> اختيار الطريقة المناسبة لطبيعة المهمة.</li>
+          <li><strong>التدريب:</strong> ضبط معاملات النموذج باستخدام بيانات التدريب.</li>
+          <li><strong>التقييم:</strong> قياس الأداء على بيانات لم يرها النموذج أثناء التدريب.</li>
+          <li><strong>النشر والمتابعة:</strong> استخدام النموذج ومراقبة أدائه بمرور الوقت.</li>
+        </ol>
+
+        <h3>4. الأنواع الرئيسية للتعلم الآلي</h3>
+        <div class="sub-grid">
+          <div class="sub-card">
+            <h4>Supervised Learning</h4>
+            <p>التعلم الخاضع للإشراف: يتدرب النموذج على بيانات تحتوي على أمثلة وإجابات صحيحة معروفة.</p>
+            <p><strong>مثال:</strong> تصنيف رسائل البريد إلى مزعجة وغير مزعجة.</p>
+          </div>
+          <div class="sub-card">
+            <h4>Unsupervised Learning</h4>
+            <p>التعلم غير الخاضع للإشراف: يبحث النموذج عن مجموعات أو أنماط في بيانات لا تحتوي على إجابات محددة مسبقًا.</p>
+            <p><strong>مثال:</strong> تقسيم العملاء إلى مجموعات حسب سلوك الشراء.</p>
+          </div>
+          <div class="sub-card">
+            <h4>Reinforcement Learning</h4>
+            <p>التعلم المعزز: يتعلم النظام من التفاعل مع بيئة، ويحصل على مكافآت أو عقوبات وفقًا للنتائج.</p>
+            <p><strong>مثال:</strong> تدريب وكيل افتراضي على لعبة.</p>
+          </div>
+        </div>
+
+        <h3>5. خوارزميات مشهورة</h3>
+        <ul>
+          <li>Linear Regression: الانحدار الخطي للتنبؤ بالقيم الرقمية.</li>
+          <li>Decision Trees: أشجار القرار للتصنيف أو التنبؤ.</li>
+          <li>Random Forest: مجموعة من أشجار القرار لتحسين الاستقرار.</li>
+          <li>K-Nearest Neighbors: التصنيف اعتمادًا على أقرب الأمثلة.</li>
+          <li>Support Vector Machines: خوارزميات للفصل بين الفئات.</li>
+          <li>K-Means: تجميع البيانات في مجموعات.</li>
+        </ul>
+
+        <h3>6. التحديات</h3>
+        <p>
+          قد يعاني النموذج من فرط التخصيص (Overfitting)، أي حفظ تفاصيل بيانات التدريب بدلًا من تعلم أنماط قابلة للتعميم. كما قد يتأثر بجودة البيانات أو اختلال تمثيل الفئات، ولذلك يجب استخدام تقييم مناسب ومراقبة الأداء بعد النشر.
+        </p>
+      </div>
+    </section>
+
+    <!-- DL -->
+    <section class="section container article-section" id="dl">
+      <div class="section-heading">
+        <span class="eyebrow">06 / DEEP LEARNING</span>
+        <h2>Deep Learning <span class="accent">(DL)</span></h2>
+        <p>التعلم العميق: شبكات عصبية متعددة الطبقات تتعلم تمثيلات معقدة.</p>
+      </div>
+
+      <div class="article-card">
+        <h3>1. تعريف التعلم العميق</h3>
+        <p>
+          التعلم العميق هو فرع من التعلم الآلي يعتمد على الشبكات العصبية الاصطناعية ذات الطبقات المتعددة. تسمح هذه الطبقات للنموذج بتعلم تمثيلات متدرجة للبيانات، بدءًا من الخصائص البسيطة وصولًا إلى الأنماط الأكثر تعقيدًا.
+        </p>
+
+        <h3>2. الشبكات العصبية الاصطناعية</h3>
+        <p>
+          تتكون الشبكة العصبية من وحدات حسابية مترابطة تسمى العصبونات الاصطناعية. تستقبل كل وحدة مدخلات، وتطبق عليها أوزانًا ودالة تنشيط، ثم تمرر الناتج إلى الطبقة التالية.
+        </p>
+
+        <div class="neural-diagram">
+          <div class="neural-column">
+            <span>INPUT</span>
+            <i></i><i></i><i></i>
+          </div>
+          <div class="neural-lines">→</div>
+          <div class="neural-column">
+            <span>HIDDEN</span>
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="neural-lines">→</div>
+          <div class="neural-column">
+            <span>OUTPUT</span>
+            <i></i><i></i>
+          </div>
+        </div>
+
+        <h3>3. طبقات الشبكة العصبية</h3>
+        <ul>
+          <li><strong>طبقة الإدخال:</strong> تستقبل البيانات الأولية.</li>
+          <li><strong>الطبقات المخفية:</strong> تعالج المعلومات وتتعلم العلاقات والخصائص.</li>
+          <li><strong>طبقة الإخراج:</strong> تنتج التنبؤ أو التصنيف أو المحتوى المطلوب.</li>
+        </ul>
+
+        <h3>4. كيف تتعلم الشبكة؟</h3>
+        <p>
+          أثناء التدريب تنتج الشبكة مخرجات، ثم تُقارن هذه المخرجات بالقيم المستهدفة باستخدام دالة خسارة (Loss Function). بعد ذلك تُحسب المشتقات باستخدام الانتشار العكسي (Backpropagation)، وتُحدّث الأوزان باستخدام خوارزميات التحسين مثل Gradient Descent.
+        </p>
+
+        <h3>5. أنواع معمارية مشهورة</h3>
+        <div class="sub-grid">
+          <div class="sub-card"><h4>CNN</h4><p>الشبكات الالتفافية، وتستخدم على نطاق واسع في تحليل الصور والبيانات ذات البنية المكانية.</p></div>
+          <div class="sub-card"><h4>RNN</h4><p>الشبكات المتكررة، صممت لمعالجة التسلسلات والبيانات التي يعتمد فيها العنصر على سياق سابق.</p></div>
+          <div class="sub-card"><h4>LSTM / GRU</h4><p>أنواع من الشبكات المتكررة تستخدم آليات بوابات للمساعدة في التعامل مع الاعتماد طويل المدى.</p></div>
+          <div class="sub-card"><h4>Transformers</h4><p>معمارية تعتمد على آلية الانتباه، وأصبحت أساسية في كثير من نماذج اللغة والأنظمة التوليدية الحديثة.</p></div>
+        </div>
+
+        <h3>6. متطلبات التعلم العميق</h3>
+        <p>
+          يحتاج تدريب النماذج العميقة غالبًا إلى كميات كبيرة من البيانات والقدرة الحاسوبية والوقت. وتستخدم وحدات معالجة الرسوميات (GPUs) أو مسرعات متخصصة لتسريع العمليات الحسابية.
+        </p>
+
+        <h3>7. التطبيقات</h3>
+        <ul>
+          <li>التعرف على الصور والأشياء.</li>
+          <li>تحويل الكلام إلى نص والتعرف على الصوت.</li>
+          <li>تحليل الصور الطبية.</li>
+          <li>معالجة اللغة الطبيعية.</li>
+          <li>أنظمة الترجمة والتلخيص.</li>
+          <li>النماذج التوليدية الحديثة.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GENAI -->
+    <section class="section container article-section" id="genai">
+      <div class="section-heading">
+        <span class="eyebrow">07 / GENERATIVE AI</span>
+        <h2>Generative AI <span class="accent">(GenAI)</span></h2>
+        <p>الذكاء الاصطناعي التوليدي: إنشاء محتوى جديد اعتمادًا على ما تعلمه النموذج.</p>
+      </div>
+
+      <div class="article-card">
+        <h3>1. تعريف الذكاء الاصطناعي التوليدي</h3>
+        <p>
+          الذكاء الاصطناعي التوليدي هو مجموعة من الأساليب والأنظمة التي تنتج محتوى جديدًا يشبه الأنماط الموجودة في بيانات التدريب. ويمكن أن يكون هذا المحتوى نصًا أو صورة أو صوتًا أو فيديو أو شيفرة برمجية.
+        </p>
+        <p>
+          لا يعني وصف المحتوى بأنه جديد أنه صحيح بالضرورة أو أنه يعكس فهمًا بشريًا. فالنموذج يولد مخرجات وفق آليات رياضية واحتمالية، وقد ينتج معلومات غير دقيقة.
+        </p>
+
+        <h3>2. كيف يعمل؟</h3>
+        <ol>
+          <li>جمع بيانات مناسبة وتجهيزها وفق متطلبات النموذج.</li>
+          <li>تدريب النموذج على تعلم الأنماط والعلاقات.</li>
+          <li>إجراء ضبط إضافي أو تحسين لسلوك النموذج عند الحاجة.</li>
+          <li>استقبال طلب المستخدم أو المدخلات.</li>
+          <li>توليد المحتوى بناءً على المدخلات والسياق.</li>
+          <li>تقييم المخرجات ومراجعتها قبل الاعتماد عليها.</li>
+        </ol>
+
+        <h3>3. أشكال المحتوى التوليدي</h3>
+        <div class="sub-grid">
+          <div class="sub-card"><h4>Text Generation</h4><p>كتابة النصوص والتلخيص والترجمة والإجابة عن الأسئلة.</p></div>
+          <div class="sub-card"><h4>Image Generation</h4><p>إنشاء الصور والتصميمات من أوصاف نصية أو مدخلات بصرية.</p></div>
+          <div class="sub-card"><h4>Audio Generation</h4><p>توليد الكلام والأصوات والموسيقى باستخدام نماذج متخصصة.</p></div>
+          <div class="sub-card"><h4>Video Generation</h4><p>إنشاء مقاطع فيديو أو تحريك مشاهد وفق وصف أو صور مرجعية.</p></div>
+          <div class="sub-card"><h4>Code Generation</h4><p>اقتراح الشيفرات وشرحها والمساعدة في اكتشاف الأخطاء البرمجية.</p></div>
+          <div class="sub-card"><h4>Multimodal AI</h4><p>معالجة أكثر من نوع من البيانات، مثل النص والصورة والصوت معًا.</p></div>
+        </div>
+
+        <h3>4. النماذج اللغوية الكبيرة</h3>
+        <p>
+          النماذج اللغوية الكبيرة (LLMs) هي نماذج مدربة على كميات ضخمة من النصوص، وتستخدم غالبًا معمارية Transformer. تتعلم هذه النماذج العلاقات بين الكلمات والرموز، ويمكنها أداء مهام مثل التلخيص والترجمة والإجابة عن الأسئلة وتوليد النصوص.
+        </p>
+
+        <h3>5. التنبؤ مقابل التوليد</h3>
+        <p>
+          قد يستخدم نموذج تقليدي التنبؤ لتحديد الفئة التي تنتمي إليها صورة أو تقدير قيمة رقمية. أما النموذج التوليدي فيهدف إلى إنشاء عينة جديدة، مثل كتابة فقرة أو توليد صورة. ومع ذلك، يمكن أن يجمع النظام الواحد بين قدرات التنبؤ والتوليد.
+        </p>
+
+        <h3>6. القيود والمخاطر</h3>
+        <ul>
+          <li>إنتاج معلومات غير صحيحة أو مختلقة.</li>
+          <li>إعادة إنتاج تحيزات موجودة في بيانات التدريب.</li>
+          <li>احتمال انتهاك الخصوصية أو حقوق الملكية الفكرية.</li>
+          <li>إمكانية استخدام المحتوى في التضليل أو انتحال الهوية.</li>
+          <li>الحاجة إلى مراجعة بشرية في الاستخدامات الحساسة.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="section container article-section" id="comparison">
+      <div class="section-heading">
+        <span class="eyebrow">08 / COMPARISON</span>
+        <h2 data-ar="العلاقة والمقارنة بين المجالات" data-en="Relationship & Comparison">العلاقة والمقارنة بين المجالات</h2>
+      </div>
+
+      <div class="article-card">
+        <h3>العلاقة بين AI وML وDL</h3>
+        <p>
+          يمكن توضيح العلاقة الأساسية باعتبار الذكاء الاصطناعي المجال الأوسع، والتعلم الآلي فرعًا منه، والتعلم العميق فرعًا من التعلم الآلي. لكن الذكاء الاصطناعي التوليدي ليس بالضرورة مستوى رابعًا داخل هذا التسلسل؛ بل هو مجال للقدرات والمهام التوليدية، وتعتمد كثير من أنظمته الحديثة على التعلم العميق.
+        </p>
+
+        <div class="hierarchy">
+          <div class="hierarchy-box ai-box">
+            <strong>ARTIFICIAL INTELLIGENCE</strong>
+            <span>AI — المجال الأوسع</span>
+            <div class="hierarchy-box ml-box">
+              <strong>MACHINE LEARNING</strong>
+              <span>ML — التعلم من البيانات</span>
+              <div class="hierarchy-box dl-box">
+                <strong>DEEP LEARNING</strong>
+                <span>DL — الشبكات العصبية العميقة</span>
+              </div>
+            </div>
+          </div>
+          <div class="genai-note">
+            <strong>GENERATIVE AI</strong>
+            <span>قدرة أو فئة من المهام يمكن تنفيذها بنماذج تعتمد على DL وغيرها من الأساليب التوليدية.</span>
+          </div>
+        </div>
+
+        <h3>جدول المقارنة</h3>
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>وجه المقارنة</th>
+                <th>AI</th>
+                <th>ML</th>
+                <th>DL</th>
+                <th>GenAI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>المفهوم</td><td>مجال شامل</td><td>فرع من AI</td><td>فرع من ML</td><td>قدرة توليدية</td></tr>
+              <tr><td>الهدف</td><td>تنفيذ مهام ذكية</td><td>تعلم الأنماط</td><td>تعلم تمثيلات عميقة</td><td>إنشاء محتوى</td></tr>
+              <tr><td>الأساس</td><td>قواعد ونماذج وأساليب متنوعة</td><td>خوارزميات وبيانات</td><td>شبكات عصبية متعددة الطبقات</td><td>نماذج توليدية</td></tr>
+              <tr><td>المخرجات</td><td>قرارات أو تنبؤات أو أفعال</td><td>تصنيف أو تنبؤ</td><td>تمثيلات وتنبؤات</td><td>نصوص وصور وصوت وغيرها</td></tr>
+              <tr><td>مثال</td><td>نظام خبير</td><td>توقع الأسعار</td><td>التعرف على الصور</td><td>إنشاء صورة من وصف</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPLICATIONS -->
+    <section class="section container article-section" id="applications">
+      <div class="section-heading">
+        <span class="eyebrow">09 / REAL WORLD APPLICATIONS</span>
+        <h2 data-ar="التطبيقات العملية" data-en="Real-World Applications">التطبيقات العملية</h2>
+      </div>
+
+      <div class="application-grid">
+        <div class="application-card">
+          <span>01</span><h3>Healthcare</h3>
+          <p>تحليل الصور الطبية، ودعم البحث الطبي، والمساعدة في اكتشاف أنماط قد تحتاج إلى مراجعة الطبيب.</p>
+        </div>
+        <div class="application-card">
+          <span>02</span><h3>Education</h3>
+          <p>التعلم الشخصي، وشرح المفاهيم، وتوليد أسئلة تدريبية، ومساعدة المعلمين في إعداد المواد التعليمية.</p>
+        </div>
+        <div class="application-card">
+          <span>03</span><h3>Transportation</h3>
+          <p>تحليل حركة المرور، وتحسين المسارات، ودعم أنظمة مساعدة السائق.</p>
+        </div>
+        <div class="application-card">
+          <span>04</span><h3>Business</h3>
+          <p>تحليل سلوك العملاء، والتنبؤ بالطلب، وأتمتة بعض إجراءات خدمة العملاء.</p>
+        </div>
+        <div class="application-card">
+          <span>05</span><h3>Science</h3>
+          <p>تحليل البيانات العلمية، ومساعدة الباحثين على استكشاف العلاقات بين المتغيرات.</p>
+        </div>
+        <div class="application-card">
+          <span>06</span><h3>Creative Industries</h3>
+          <p>المساعدة في التصميم والكتابة والإنتاج المرئي والسمعي وتطوير الأفكار الإبداعية.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHALLENGES -->
+    <section class="section container article-section" id="challenges">
+      <div class="section-heading">
+        <span class="eyebrow">10 / CHALLENGES & ETHICS</span>
+        <h2 data-ar="التحديات والأخلاقيات" data-en="Challenges & Ethics">التحديات والأخلاقيات</h2>
+      </div>
+
+      <div class="article-card">
+        <h3>1. الخصوصية وحماية البيانات</h3>
+        <p>تحتاج أنظمة الذكاء الاصطناعي إلى التعامل مع البيانات بطريقة مسؤولة، مع احترام حقوق الأفراد وتطبيق ضوابط مناسبة لجمع المعلومات واستخدامها وتخزينها.</p>
+
+        <h3>2. التحيز والعدالة</h3>
+        <p>إذا كانت بيانات التدريب غير متوازنة أو تعكس تحيزات اجتماعية، فقد تتعلم النماذج أنماطًا غير عادلة. لذلك ينبغي اختبار الأداء على مجموعات متنوعة ومراجعة النتائج باستمرار.</p>
+
+        <h3>3. الشفافية وقابلية التفسير</h3>
+        <p>قد يكون من الصعب تفسير بعض النماذج المعقدة. وتزداد أهمية تقديم معلومات واضحة حول قدرات النظام وحدوده، خاصة في المجالات التي تؤثر على حياة الناس.</p>
+
+        <h3>4. الموثوقية والأمان</h3>
+        <p>قد تخطئ الأنظمة أو تتعرض لمحاولات تضليل أو مدخلات مصممة للتأثير على نتائجها. ويجب اختبارها وحمايتها قبل استخدامها في تطبيقات مهمة.</p>
+
+        <h3>5. الملكية الفكرية</h3>
+        <p>يثير استخدام المحتوى في التدريب وتوليد الأعمال الجديدة أسئلة حول حقوق أصحاب الأعمال ومصادر البيانات، ويجب مراعاة القوانين والسياسات المعمول بها.</p>
+
+        <h3>6. الاستخدام المسؤول</h3>
+        <p>يتطلب الاستخدام المسؤول تحديد الغرض من النظام، وتقييم المخاطر، وتوفير رقابة بشرية مناسبة، وإبلاغ المستخدمين بحدود التقنية، وعدم الاعتماد على مخرجاتها دون تحقق عندما تكون النتائج مهمة.</p>
+      </div>
+    </section>
+
+    <!-- FUTURE -->
+    <section class="section container article-section" id="future">
+      <div class="section-heading">
+        <span class="eyebrow">11 / THE FUTURE</span>
+        <h2 data-ar="مستقبل الذكاء الاصطناعي" data-en="The Future of AI">مستقبل الذكاء الاصطناعي</h2>
+      </div>
+
+      <div class="article-card">
+        <p>
+          من المتوقع استمرار تطور أنظمة الذكاء الاصطناعي من حيث الكفاءة والقدرة على التعامل مع أنواع متعددة من البيانات. ويشمل ذلك تحسين النماذج متعددة الوسائط، وتطوير أنظمة أكثر تخصصًا، وتقليل تكلفة التدريب والتشغيل.
+        </p>
+
+        <h3>اتجاهات مستقبلية مهمة</h3>
+        <ul>
+          <li><strong>Multimodal AI:</strong> أنظمة تجمع بين النص والصورة والصوت والفيديو.</li>
+          <li><strong>AI Agents:</strong> أنظمة تستطيع تنفيذ سلسلة من المهام ضمن حدود وصلاحيات محددة.</li>
+          <li><strong>Edge AI:</strong> تشغيل نماذج الذكاء الاصطناعي على الأجهزة المحلية.</li>
+          <li><strong>Explainable AI:</strong> تحسين فهم أسباب قرارات النماذج.</li>
+          <li><strong>Responsible AI:</strong> تعزيز الأمان والعدالة والخصوصية والشفافية.</li>
+          <li><strong>Scientific AI:</strong> دعم البحث والاكتشاف العلمي في مجالات متعددة.</li>
+        </ul>
+
+        <h3>دور الإنسان</h3>
+        <p>
+          لا يقتصر مستقبل الذكاء الاصطناعي على تطوير النماذج، بل يعتمد أيضًا على قدرة المجتمعات على وضع قواعد مناسبة، وتطوير التعليم والمهارات، وتحقيق التوازن بين الابتكار وحماية الإنسان.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="section container article-section" id="conclusion">
+      <div class="section-heading">
+        <span class="eyebrow">12 / CONCLUSION</span>
+        <h2 data-ar="الخاتمة والتوصيات" data-en="Conclusion & Recommendations">الخاتمة والتوصيات</h2>
+      </div>
+
+      <div class="article-card">
+        <p>
+          أوضح البحث أن الذكاء الاصطناعي يمثل مجالًا واسعًا يضم أساليب متعددة لبناء أنظمة قادرة على أداء مهام ذكية. ويعد التعلم الآلي أحد فروعه التي تعتمد على اكتشاف الأنماط من البيانات، بينما يمثل التعلم العميق مجموعة من الأساليب القائمة على الشبكات العصبية متعددة الطبقات.
+        </p>
+        <p>
+          أما الذكاء الاصطناعي التوليدي فيركز على إنشاء محتوى جديد، ويعتمد كثير من تطبيقاته الحديثة على نماذج التعلم العميق. وبذلك فإن العلاقة بين المجالات ليست مجرد تشابه في الأسماء، بل هي علاقة علمية وتقنية تتضح من أهداف كل مجال وطريقة عمله.
+        </p>
+
+        <h3>التوصيات</h3>
+        <ol>
+          <li>تعلم أساسيات البرمجة والرياضيات والإحصاء لفهم الذكاء الاصطناعي.</li>
+          <li>استخدام مصادر علمية موثوقة عند دراسة التقنيات الحديثة.</li>
+          <li>التحقق من المعلومات التي تنتجها النماذج التوليدية.</li>
+          <li>احترام الخصوصية وحقوق الملكية الفكرية.</li>
+          <li>تعزيز الوعي بالمخاطر الأخلاقية والاجتماعية.</li>
+          <li>استخدام الذكاء الاصطناعي كأداة مساعدة تدعم التفكير البشري ولا تلغيه.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SOURCES -->
+    <section class="section container article-section" id="sources">
+      <div class="section-heading">
+        <span class="eyebrow">13 / REFERENCES</span>
+        <h2 data-ar="المصادر والمراجع" data-en="Sources & References">المصادر والمراجع</h2>
+        <p data-ar="مصادر علمية وتعليمية يمكن الرجوع إليها للتحقق والتوسع."
+           data-en="Scientific and educational references for verification and further study.">
+          مصادر علمية وتعليمية يمكن الرجوع إليها للتحقق والتوسع.
+        </p>
+      </div>
+
+      <div class="sources-grid">
+        <a class="source-card" href="https://www.oecd.org/en/topics/sub-issues/ai-principles.html" target="_blank" rel="noopener noreferrer">
+          <span>01 / ORGANIZATION</span>
+          <h3>OECD AI Principles</h3>
+          <p>مبادئ منظمة التعاون الاقتصادي والتنمية المتعلقة بالذكاء الاصطناعي الموثوق والمسؤول.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+
+        <a class="source-card" href="https://developers.google.com/machine-learning/intro-to-ml" target="_blank" rel="noopener noreferrer">
+          <span>02 / EDUCATION</span>
+          <h3>Google — Introduction to ML</h3>
+          <p>مقدمة تعليمية لمفاهيم التعلم الآلي وتطبيقاته.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+
+        <a class="source-card" href="https://www.deeplearningbook.org/" target="_blank" rel="noopener noreferrer">
+          <span>03 / ACADEMIC BOOK</span>
+          <h3>Deep Learning</h3>
+          <p>كتاب أكاديمي من تأليف Ian Goodfellow وYoshua Bengio وAaron Courville.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+
+        <a class="source-card" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer">
+          <span>04 / RESEARCH PAPER</span>
+          <h3>Attention Is All You Need</h3>
+          <p>البحث العلمي الذي قدم معمارية Transformer عام 2017.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+
+        <a class="source-card" href="https://doi.org/10.6028/NIST.AI.600-1" target="_blank" rel="noopener noreferrer">
+          <span>05 / TECHNICAL REPORT</span>
+          <h3>NIST Generative AI Profile</h3>
+          <p>مرجع تقني لمخاطر الذكاء الاصطناعي التوليدي وإدارتها.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+
+        <a class="source-card" href="https://cloud.google.com/learn/training/machinelearning-ai" target="_blank" rel="noopener noreferrer">
+          <span>06 / TRAINING</span>
+          <h3>Google Cloud AI & ML</h3>
+          <p>مواد تدريبية ومعلومات تعليمية حول الذكاء الاصطناعي والتعلم الآلي.</p>
+          <b>VISIT SOURCE ↗</b>
+        </a>
+      </div>
+
+      <p class="reference-note">
+        ملاحظة: تم إعداد هذا البحث لأغراض تعليمية. ينبغي الرجوع إلى النصوص الأصلية للمراجع عند الاقتباس الأكاديمي أو التحقق من التفاصيل.
+      </p>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section container team-section" id="team">
+      <div class="section-heading">
+        <span class="eyebrow">THE PEOPLE BEHIND THE PROJECT</span>
+        <h2 data-ar="فريق العمل" data-en="Our Team">فريق العمل</h2>
+        <p data-ar="خلف كل مشروع ناجح فريق يعمل بهدف واحد."
+           data-en="Behind every successful project is a team working toward one goal.">
+          خلف كل مشروع ناجح فريق يعمل بهدف واحد.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card leader-card">
+          <div class="member-avatar">M</div>
+          <span class="leader-label">PROJECT LEADER</span>
+          <h3>MOHAMED</h3>
+          <p>Research Leader & Project Coordinator</p>
+        </div>
+
+        <div class="team-card">
+          <div class="member-avatar">Y</div>
+          <span class="member-label">TEAM MEMBER</span>
+          <h3>YASSEN</h3>
+          <p>Research Team</p>
+        </div>
+
+        <div class="team-card">
+          <div class="member-avatar">M</div>
+          <span class="member-label">TEAM MEMBER</span>
+          <h3>MINA</h3>
+          <p>Research Team</p>
+        </div>
+
+        <div class="team-card">
+          <div class="member-avatar">D</div>
+          <span class="member-label">TEAM MEMBER</span>
+          <h3>DANIAL</h3>
+          <p>Research Team</p>
+        </div>
+
+        <div class="team-card">
+          <div class="member-avatar">A</div>
+          <span class="member-label">TEAM MEMBER</span>
+          <h3>ABDELRHMAN</h3>
+          <p>Research Team</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-icon">AI</span>
+        <strong>AI TECHNOLOGY</strong>
+      </div>
+
+      <p>Exploring Intelligence. Understanding Tomorrow.</p>
+
+      <div class="footer-credit">
+        <span>BY</span>
+        <strong>MOHAMED</strong>
+        <span>•</span>
+        <span>YASSEN</span>
+        <span>•</span>
+        <span>MINA</span>
+        <span>•</span>
+        <span>DANIAL</span>
+        <span>•</span>
+        <span>ABDELRHMAN</span>
+      </div>
+
+      <small>© 2026 AI TECHNOLOGY PROJECT. EDUCATIONAL PURPOSES.</small>
+    </div>
+  </footer>
+
+  <button id="topBtn" class="top-btn" aria-label="Back to top">↑</button>
+
+</body>
+</html>
